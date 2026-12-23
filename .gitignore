@@ -1,0 +1,10 @@
+# dados de terceiros (baixe com ./fetch_data.sh)
+data/
+# saída de build
+build/site/
+build/pack.b64
+dist/
+*.png
+node_modules/
+__pycache__/
+.env

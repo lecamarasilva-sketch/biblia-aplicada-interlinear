@@ -1,0 +1,2716 @@
+{
+"Psa.8.5": [
+{
+"t": "וַ/תְּחַסְּרֵ֣/הוּ",
+"tr": "va./te.cha.se.Re./hu",
+"en": "and/ you have made lack/ him",
+"s": "H9001/{H2637}/H9033",
+"m": "Hc/Vpw2ms/Sp3ms",
+"alt": "(8.6)"
+},
+{
+"t": "מְּ֭עַט",
+"tr": "Me.'at",
+"en": "little",
+"s": "{H4592}",
+"m": "HNcmsa",
+"alt": "(8.6)"
+},
+{
+"t": "מֵ/אֱלֹהִ֑ים",
+"tr": "me./'E.lo.Him",
+"en": "from/ God",
+"s": "H9006/{H0430G}",
+"m": "HR/Ncmpa",
+"alt": "(8.6)"
+},
+{
+"t": "וְ/כָב֖וֹד",
+"tr": "ve./kha.Vod",
+"en": "and/ honor",
+"s": "H9002/{H3519}",
+"m": "HC/Ncmsa",
+"alt": "(8.6)"
+},
+{
+"t": "וְ/הָדָ֣ר",
+"tr": "ve./ha.Dar",
+"en": "and/ majesty",
+"s": "H9002/{H1926}",
+"m": "HC/Ncmsa",
+"alt": "(8.6)"
+},
+{
+"t": "תְּעַטְּרֵֽ/הוּ\\׃",
+"tr": "te.'a.te.Re./hu",
+"en": "you crown/ him",
+"s": "{H5849B}/H9033\\H9016",
+"m": "HVpi2ms/Sp3ms",
+"alt": "(8.6)"
+}
+],
+"Gen.1.27": [
+{
+"t": "וַ/יִּבְרָ֨א",
+"tr": "va/i.yiv.Ra'",
+"en": "and/ he created",
+"s": "H9001/{H1254A}",
+"m": "Hc/Vqw3ms",
+"alt": null
+},
+{
+"t": "אֱלֹהִ֤ים\\׀",
+"tr": "'E.lo.Him",
+"en": "God",
+"s": "{H0430G}\\H9015",
+"m": "HNcmpa",
+"alt": null
+},
+{
+"t": "אֶת\\־",
+"tr": "'et-",
+"en": "<obj.>",
+"s": "{H0853}\\H9014",
+"m": "HTo",
+"alt": null
+},
+{
+"t": "הָֽ/אָדָם֙",
+"tr": "ha./'a.Dam",
+"en": "<the>/ humankind",
+"s": "H9009/{H0120G}",
+"m": "HTd/Ncmsa",
+"alt": null
+},
+{
+"t": "בְּ/צַלְמ֔/וֹ",
+"tr": "be./tzal.M/o",
+"en": "in/ own image/ his",
+"s": "H9003/{H6754}/H9023",
+"m": "HR/Ncmsc/Sp3ms",
+"alt": null
+},
+{
+"t": "בְּ/צֶ֥לֶם",
+"tr": "be./Tze.lem",
+"en": "in/ [the] image of",
+"s": "H9003/{H6754}",
+"m": "HR/Ncmsc",
+"alt": null
+},
+{
+"t": "אֱלֹהִ֖ים",
+"tr": "'E.lo.Him",
+"en": "God",
+"s": "{H0430G}",
+"m": "HNcmpa",
+"alt": null
+},
+{
+"t": "בָּרָ֣א",
+"tr": "ba.Ra'",
+"en": "he created",
+"s": "{H1254A}",
+"m": "HVqp3ms",
+"alt": null
+},
+{
+"t": "אֹת֑/וֹ",
+"tr": "'o.T/o",
+"en": "<obj.>/ it",
+"s": "{H0853}/H9033",
+"m": "HTo/Sp3ms",
+"alt": null
+},
+{
+"t": "זָכָ֥ר",
+"tr": "za.Khar",
+"en": "male",
+"s": "{H2145}",
+"m": "HAamsa",
+"alt": null
+},
+{
+"t": "וּ/נְקֵבָ֖ה",
+"tr": "u./ne.ke.Vah",
+"en": "and/ female",
+"s": "H9002/{H5347}",
+"m": "HC/Aafsa",
+"alt": null
+},
+{
+"t": "בָּרָ֥א",
+"tr": "ba.Ra'",
+"en": "he created",
+"s": "{H1254A}",
+"m": "HVqp3ms",
+"alt": null
+},
+{
+"t": "אֹתָֽ/ם\\׃",
+"tr": "'o.Ta/m",
+"en": "<obj.>/ them",
+"s": "{H0853}/H9038\\H9016",
+"m": "HTo/Sp3mp",
+"alt": null
+}
+],
+"Gen.9.6": [
+{
+"t": "שֹׁפֵךְ֙",
+"tr": "sho.feKh",
+"en": "[the] [one who] sheds",
+"s": "{H8210H}",
+"m": "HVqrmsc",
+"alt": null
+},
+{
+"t": "דַּ֣ם",
+"tr": "dam",
+"en": "<of> [the] blood of",
+"s": "{H1818}",
+"m": "HNcmsc",
+"alt": null
+},
+{
+"t": "הָֽ/אָדָ֔ם",
+"tr": "ha./'a.Dam",
+"en": "<the>/ humankind",
+"s": "H9009/{H0120G}",
+"m": "HTd/Ncmsa",
+"alt": null
+},
+{
+"t": "בָּֽ/אָדָ֖ם",
+"tr": "ba./'a.Dam",
+"en": "by <the>/ humankind",
+"s": "H9003/{H0120G}",
+"m": "HRd/Ncmsa",
+"alt": null
+},
+{
+"t": "דָּמ֣/וֹ",
+"tr": "da.M/o",
+"en": "blood/ his",
+"s": "{H1818}/H9023",
+"m": "HNcmsc/Sp3ms",
+"alt": null
+},
+{
+"t": "יִשָּׁפֵ֑ךְ",
+"tr": "yi.sha.Fekh",
+"en": "<it> will be shed",
+"s": "{H8210H}",
+"m": "HVNi3ms",
+"alt": null
+},
+{
+"t": "כִּ֚י",
+"tr": "ki",
+"en": "for",
+"s": "{H3588A}",
+"m": "HTc",
+"alt": null
+},
+{
+"t": "בְּ/צֶ֣לֶם",
+"tr": "be./Tze.lem",
+"en": "in/ [the] image of",
+"s": "H9003/{H6754}",
+"m": "HR/Ncmsc",
+"alt": null
+},
+{
+"t": "אֱלֹהִ֔ים",
+"tr": "'E.lo.Him",
+"en": "God",
+"s": "{H0430G}",
+"m": "HNcmpa",
+"alt": null
+},
+{
+"t": "עָשָׂ֖ה",
+"tr": "'a.Sah",
+"en": "he made",
+"s": "{H6213H}",
+"m": "HVqp3ms",
+"alt": null
+},
+{
+"t": "אֶת\\־",
+"tr": "'et-",
+"en": "<obj.>",
+"s": "{H0853}\\H9014",
+"m": "HTo",
+"alt": null
+},
+{
+"t": "הָ/אָדָֽם\\׃",
+"tr": "ha./'a.Dam",
+"en": "<the>/ humankind",
+"s": "H9009/{H0120G}\\H9016",
+"m": "HTd/Ncmsa",
+"alt": null
+}
+],
+"Gen.15.6": [
+{
+"t": "וְ/הֶאֱמִ֖ן",
+"tr": "ve./he.'e.Min",
+"en": "and/ he believed",
+"s": "H9001/{H0539}",
+"m": "Hc/Vhq3ms",
+"alt": null
+},
+{
+"t": "בַּֽ/יהוָ֑ה",
+"tr": "ba./Yah.weh",
+"en": "in/ Yahweh",
+"s": "H9003/{H3068G}",
+"m": "HR/Npt",
+"alt": null
+},
+{
+"t": "וַ/יַּחְשְׁבֶ֥/הָ",
+"tr": "va/i.yach.she.Ve./ha",
+"en": "and/ he credited/ it",
+"s": "H9001/{H2803H}/H9034",
+"m": "Hc/Vqw3ms/Sp3fs",
+"alt": null
+},
+{
+"t": "לּ֖/וֹ",
+"tr": "l/o",
+"en": "to <the>/ him",
+"s": "H9005/{H9033}",
+"m": "HRd/Sp3ms",
+"alt": null
+},
+{
+"t": "צְדָקָֽה\\׃",
+"tr": "tze.da.Kah",
+"en": "righteousness",
+"s": "{H6666}\\H9016",
+"m": "HNcfsa",
+"alt": null
+}
+],
+"Lev.19.18": [
+{
+"t": "לֹֽא\\־",
+"tr": "lo'-",
+"en": "not",
+"s": "{H3808}\\H9014",
+"m": "HTn",
+"alt": null
+},
+{
+"t": "תִקֹּ֤ם",
+"tr": "ti.Kom",
+"en": "you will avenge yourself",
+"s": "{H5358}",
+"m": "HVqi2ms",
+"alt": null
+},
+{
+"t": "וְ/לֹֽא\\־",
+"tr": "ve./lo'-",
+"en": "and/ not",
+"s": "H9002/{H3808}\\H9014",
+"m": "HC/Tn",
+"alt": null
+},
+{
+"t": "תִטֹּר֙",
+"tr": "ti.Tor",
+"en": "you will keep",
+"s": "{H5201}",
+"m": "HVqi2ms",
+"alt": null
+},
+{
+"t": "אֶת\\־",
+"tr": "'et-",
+"en": "<obj.>",
+"s": "{H0853}\\H9014",
+"m": "HTo",
+"alt": null
+},
+{
+"t": "בְּנֵ֣י",
+"tr": "be.Nei",
+"en": "[the] sons of",
+"s": "{H1121A}",
+"m": "HNcmpc",
+"alt": null
+},
+{
+"t": "עַמֶּ֔/ךָ",
+"tr": "'a.Me./kha",
+"en": "people/ your",
+"s": "{H5971A}/H9021",
+"m": "HNcmsc/Sp2ms",
+"alt": null
+},
+{
+"t": "וְ/אָֽהַבְתָּ֥",
+"tr": "ve./'a.hav.Ta",
+"en": "and/ you will love",
+"s": "H9001/{H0157G}",
+"m": "Hc/Vqq2ms",
+"alt": null
+},
+{
+"t": "לְ/רֵעֲ/ךָ֖",
+"tr": "le./re.'a./Kha",
+"en": "<to>/ neighbor/ your",
+"s": "H9005/{H7453}/H9021",
+"m": "HR/Ncmsc/Sp2ms",
+"alt": null
+},
+{
+"t": "כָּמ֑וֹ/ךָ",
+"tr": "ka.Mo./kha",
+"en": "like/ yourself",
+"s": "{H3644G}/H9031",
+"m": "HRd/Sp2ms",
+"alt": null
+},
+{
+"t": "אֲנִ֖י",
+"tr": "'a.Ni",
+"en": "I",
+"s": "{H0589}",
+"m": "HPp1bs",
+"alt": null
+},
+{
+"t": "יְהוָֽה\\׃",
+"tr": "Yah.weh",
+"en": "[am] Yahweh",
+"s": "{H3068G}\\H9016",
+"m": "HNpt",
+"alt": null
+}
+],
+"Hab.2.4": [
+{
+"t": "הִנֵּ֣ה",
+"tr": "hi.Neh",
+"en": "there!",
+"s": "{H2009}",
+"m": "HTj",
+"alt": null
+},
+{
+"t": "עֻפְּלָ֔ה",
+"tr": "'u.pe.Lah",
+"en": "it is swollen",
+"s": "{H6075A}",
+"m": "HVPp3fs",
+"alt": null
+},
+{
+"t": "לֹא\\־",
+"tr": "lo'-",
+"en": "not",
+"s": "{H3808}\\H9014",
+"m": "HTn",
+"alt": null
+},
+{
+"t": "יָשְׁרָ֥ה",
+"tr": "ya.she.Rah",
+"en": "it is upright",
+"s": "{H3474}",
+"m": "HVqp3fs",
+"alt": null
+},
+{
+"t": "נַפְשׁ֖/וֹ",
+"tr": "naf.Sh/o",
+"en": "self/ his",
+"s": "{H5315G}/H9023",
+"m": "HNcfsc/Sp3ms",
+"alt": null
+},
+{
+"t": "בּ֑/וֹ",
+"tr": "b/o",
+"en": "in/ him",
+"s": "H9003/{H9033}",
+"m": "HR/Sp3ms",
+"alt": null
+},
+{
+"t": "וְ/צַדִּ֖יק",
+"tr": "ve./tza.Dik",
+"en": "and/ [the] righteous",
+"s": "H9002/{H6662}",
+"m": "HC/Aamsa",
+"alt": null
+},
+{
+"t": "בֶּ/אֱמוּנָת֥/וֹ",
+"tr": "be./'e.mu.na.T/o",
+"en": "by/ faithfulness/ his",
+"s": "H9003/{H0530}/H9023",
+"m": "HR/Ncfsc/Sp3ms",
+"alt": null
+},
+{
+"t": "יִחְיֶֽה\\׃",
+"tr": "yich.Yeh",
+"en": "he will live",
+"s": "{H2421}\\H9016",
+"m": "HVqi3ms",
+"alt": null
+}
+],
+"Mat.22.39": [
+{
+"t": "δευτέρα",
+"tr": "deutera",
+"en": "[The] second",
+"s": "G1208",
+"m": "A-NSF",
+"lem": "δεύτερος",
+"gl": "secondly"
+},
+{
+"t": "δὲ",
+"tr": "de",
+"en": "also",
+"s": "G1161",
+"m": "CONJ",
+"lem": "δέ",
+"gl": "but/and"
+},
+{
+"t": "ὁμοία",
+"tr": "homoia",
+"en": "[is] like",
+"s": "G3664",
+"m": "A-NSF",
+"lem": "ὅμοιος",
+"gl": "like"
+},
+{
+"t": "αὐτῇ·",
+"tr": "autē",
+"en": "to it:",
+"s": "G0846",
+"m": "P-DSF",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "ἀγαπήσεις",
+"tr": "agapēseis",
+"en": "You will love",
+"s": "G0025",
+"m": "V-FAI-2S",
+"lem": "ἀγαπάω",
+"gl": "to love"
+},
+{
+"t": "τὸν",
+"tr": "ton",
+"en": "the",
+"s": "G3588",
+"m": "T-ASM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "πλησίον",
+"tr": "plēsion",
+"en": "neighbour",
+"s": "G4139",
+"m": "ADV",
+"lem": "πλησίον",
+"gl": "near/neighbour"
+},
+{
+"t": "σου",
+"tr": "sou",
+"en": "of you",
+"s": "G4771",
+"m": "P-2GS",
+"lem": "σύ",
+"gl": "you"
+},
+{
+"t": "ὡς",
+"tr": "hōs",
+"en": "as",
+"s": "G5613",
+"m": "PRT",
+"lem": "ὡς",
+"gl": "which/how"
+},
+{
+"t": "σεαυτόν.",
+"tr": "seauton",
+"en": "yourself.’",
+"s": "G4771",
+"m": "F-2ASM",
+"lem": "σεαυτοῦ",
+"gl": "yourself"
+}
+],
+"Rom.1.17": [
+{
+"t": "δικαιοσύνη",
+"tr": "dikaiosunē",
+"en": "[The] righteousness",
+"s": "G1343",
+"m": "N-NSF",
+"lem": "δικαιοσύνη",
+"gl": "righteousness"
+},
+{
+"t": "γὰρ",
+"tr": "gar",
+"en": "for",
+"s": "G1063",
+"m": "CONJ",
+"lem": "γάρ",
+"gl": "for"
+},
+{
+"t": "θεοῦ",
+"tr": "theou",
+"en": "of God",
+"s": "G2316",
+"m": "N-GSM-T",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "in",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "αὐτῷ",
+"tr": "autō",
+"en": "it",
+"s": "G0846",
+"m": "P-DSN",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "ἀποκαλύπτεται",
+"tr": "apokaluptetai",
+"en": "is revealed",
+"s": "G0601",
+"m": "V-PPI-3S",
+"lem": "ἀποκαλύπτω",
+"gl": "to reveal"
+},
+{
+"t": "ἐκ",
+"tr": "ek",
+"en": "from",
+"s": "G1537",
+"m": "PREP",
+"lem": "ἐκ",
+"gl": "out from"
+},
+{
+"t": "πίστεως",
+"tr": "pisteōs",
+"en": "faith",
+"s": "G4102G",
+"m": "N-GSF",
+"lem": "πίστις",
+"gl": "faith"
+},
+{
+"t": "εἰς",
+"tr": "eis",
+"en": "to",
+"s": "G1519",
+"m": "PREP",
+"lem": "εἰς",
+"gl": "toward"
+},
+{
+"t": "πίστιν",
+"tr": "pistin",
+"en": "faith",
+"s": "G4102G",
+"m": "N-ASF",
+"lem": "πίστις",
+"gl": "faith"
+},
+{
+"t": "καθὼς",
+"tr": "kathōs",
+"en": "even as",
+"s": "G2531",
+"m": "CONJ",
+"lem": "καθώς",
+"gl": "as/just as"
+},
+{
+"t": "γέγραπται·",
+"tr": "gegraptai",
+"en": "it has been written:",
+"s": "G1125",
+"m": "V-RPI-3S",
+"lem": "γράφω",
+"gl": "to write"
+},
+{
+"t": "ὁ",
+"tr": "ho",
+"en": "<the>",
+"s": "G3588",
+"m": "T-NSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "δὲ",
+"tr": "de",
+"en": "And",
+"s": "G1161",
+"m": "CONJ",
+"lem": "δέ",
+"gl": "but/and"
+},
+{
+"t": "δίκαιος",
+"tr": "dikaios",
+"en": "the righteous",
+"s": "G1342",
+"m": "A-NSM",
+"lem": "δίκαιος",
+"gl": "just"
+},
+{
+"t": "ἐκ",
+"tr": "ek",
+"en": "by",
+"s": "G1537",
+"m": "PREP",
+"lem": "ἐκ",
+"gl": "out from"
+},
+{
+"t": "πίστεως",
+"tr": "pisteōs",
+"en": "faith",
+"s": "G4102G",
+"m": "N-GSF",
+"lem": "πίστις",
+"gl": "faith"
+},
+{
+"t": "ζήσεται.¶",
+"tr": "zēsetai",
+"en": "will live.",
+"s": "G2198",
+"m": "V-FDI-3S",
+"lem": "ζάω",
+"gl": "to live"
+}
+],
+"Rom.4.3": [
+{
+"t": "τί",
+"tr": "ti",
+"en": "What",
+"s": "G5101",
+"m": "I-ASN",
+"lem": "τίς",
+"gl": "which?"
+},
+{
+"t": "γὰρ",
+"tr": "gar",
+"en": "for",
+"s": "G1063",
+"m": "CONJ",
+"lem": "γάρ",
+"gl": "for"
+},
+{
+"t": "ἡ",
+"tr": "hē",
+"en": "the",
+"s": "G3588",
+"m": "T-NSF",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "γραφὴ",
+"tr": "graphē",
+"en": "Scripture",
+"s": "G1124",
+"m": "N-NSF",
+"lem": "γραφή",
+"gl": "a writing"
+},
+{
+"t": "λέγει;",
+"tr": "legei",
+"en": "says?",
+"s": "G3004G",
+"m": "V-PAI-3S",
+"lem": "λέγω",
+"gl": "to speak"
+},
+{
+"t": "ἐπίστευσεν",
+"tr": "episteusen",
+"en": "Believed",
+"s": "G4100",
+"m": "V-AAI-3S",
+"lem": "πιστεύω",
+"gl": "to trust (in)"
+},
+{
+"t": "δὲ",
+"tr": "de",
+"en": "then",
+"s": "G1161",
+"m": "CONJ",
+"lem": "δέ",
+"gl": "but/and"
+},
+{
+"t": "Ἀβραὰμ",
+"tr": "Abraam",
+"en": "Abraham",
+"s": "G0011",
+"m": "N-NSM-P",
+"lem": "Ἀβραάμ",
+"gl": "Abraham"
+},
+{
+"t": "τῷ",
+"tr": "tō",
+"en": "<the>",
+"s": "G3588",
+"m": "T-DSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "θεῷ,",
+"tr": "theō",
+"en": "in God,",
+"s": "G2316",
+"m": "N-DSM-T",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "καὶ",
+"tr": "kai",
+"en": "and",
+"s": "G2532",
+"m": "CONJ",
+"lem": "καί",
+"gl": "and"
+},
+{
+"t": "ἐλογίσθη",
+"tr": "elogisthē",
+"en": "it was reckoned",
+"s": "G3049",
+"m": "V-API-3S",
+"lem": "λογίζομαι",
+"gl": "to count"
+},
+{
+"t": "αὐτῷ",
+"tr": "autō",
+"en": "to him",
+"s": "G0846",
+"m": "P-DSM",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "εἰς",
+"tr": "eis",
+"en": "for",
+"s": "G1519",
+"m": "PREP",
+"lem": "εἰς",
+"gl": "toward"
+},
+{
+"t": "δικαιοσύνην.",
+"tr": "dikaiosunēn",
+"en": "righteousness.",
+"s": "G1343",
+"m": "N-ASF",
+"lem": "δικαιοσύνη",
+"gl": "righteousness"
+}
+],
+"Rom.8.29": [
+{
+"t": "ὅτι",
+"tr": "hoti",
+"en": "For",
+"s": "G3754H",
+"m": "CONJ",
+"lem": "ὅτι",
+"gl": "that/since"
+},
+{
+"t": "οὓς",
+"tr": "hous",
+"en": "those whom",
+"s": "G3739",
+"m": "R-APM",
+"lem": "ὅς, ἥ",
+"gl": "which"
+},
+{
+"t": "προέγνω,",
+"tr": "proegnō",
+"en": "He foreknew,",
+"s": "G4267",
+"m": "V-2AAI-3S",
+"lem": "προγινώσκω",
+"gl": "to know/choose"
+},
+{
+"t": "καὶ",
+"tr": "kai",
+"en": "also",
+"s": "G2532",
+"m": "CONJ",
+"lem": "καί",
+"gl": "and"
+},
+{
+"t": "προώρισεν",
+"tr": "proōrisen",
+"en": "He predestined [to be]",
+"s": "G4309",
+"m": "V-AAI-3S",
+"lem": "προορίζω",
+"gl": "to predestine"
+},
+{
+"t": "συμμόρφους",
+"tr": "summorphous",
+"en": "conformed to",
+"s": "G4832",
+"m": "A-APM",
+"lem": "σύμμορφος",
+"gl": "conformed"
+},
+{
+"t": "τῆς",
+"tr": "tēs",
+"en": "the",
+"s": "G3588",
+"m": "T-GSF",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "εἰκόνος",
+"tr": "eikonos",
+"en": "image",
+"s": "G1504",
+"m": "N-GSF",
+"lem": "εἰκών",
+"gl": "image"
+},
+{
+"t": "τοῦ",
+"tr": "tou",
+"en": "of the",
+"s": "G3588",
+"m": "T-GSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "υἱοῦ",
+"tr": "huiou",
+"en": "Son",
+"s": "G5207",
+"m": "N-GSM",
+"lem": "υἱός",
+"gl": "son"
+},
+{
+"t": "αὐτοῦ",
+"tr": "autou",
+"en": "of Him",
+"s": "G0846",
+"m": "P-GSM",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "εἰς",
+"tr": "eis",
+"en": "for",
+"s": "G1519",
+"m": "PREP",
+"lem": "εἰς",
+"gl": "toward"
+},
+{
+"t": "τὸ",
+"tr": "to",
+"en": "<the>",
+"s": "G3588",
+"m": "T-ASN",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "εἶναι",
+"tr": "einai",
+"en": "to be",
+"s": "G1511",
+"m": "V-PAN",
+"lem": "εἰμί",
+"gl": "to be"
+},
+{
+"t": "αὐτὸν",
+"tr": "auton",
+"en": "Him",
+"s": "G0846",
+"m": "P-ASM",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "πρωτότοκον",
+"tr": "prōtotokon",
+"en": "firstborn",
+"s": "G4416",
+"m": "A-ASM",
+"lem": "πρωτότοκος",
+"gl": "firstborn"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "among",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "πολλοῖς",
+"tr": "pollois",
+"en": "many",
+"s": "G4183",
+"m": "A-DPM",
+"lem": "πολύς",
+"gl": "much"
+},
+{
+"t": "ἀδελφοῖς·",
+"tr": "adelphois",
+"en": "brothers;",
+"s": "G0080",
+"m": "N-DPM",
+"lem": "ἀδελφός",
+"gl": "brother"
+}
+],
+"Rom.13.10": [
+{
+"t": "ἡ",
+"tr": "hē",
+"en": "<the>",
+"s": "G3588",
+"m": "T-NSF",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "ἀγάπη",
+"tr": "agapē",
+"en": "Love",
+"s": "G0026",
+"m": "N-NSF",
+"lem": "ἀγάπη",
+"gl": "love"
+},
+{
+"t": "τῷ",
+"tr": "tō",
+"en": "to the",
+"s": "G3588",
+"m": "T-DSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "πλησίον",
+"tr": "plēsion",
+"en": "neighbour",
+"s": "G4139",
+"m": "ADV",
+"lem": "πλησίον",
+"gl": "near/neighbour"
+},
+{
+"t": "κακὸν",
+"tr": "kakon",
+"en": "evil",
+"s": "G2556G",
+"m": "A-ASN",
+"lem": "κακός",
+"gl": "evil/harm"
+},
+{
+"t": "οὐκ",
+"tr": "ouk",
+"en": "not",
+"s": "G3756",
+"m": "PRT-N",
+"lem": "οὐ",
+"gl": "no"
+},
+{
+"t": "ἐργάζεται·",
+"tr": "ergazetai",
+"en": "does do;",
+"s": "G2038",
+"m": "V-PNI-3S",
+"lem": "ἐργάζομαι",
+"gl": "to work"
+},
+{
+"t": "πλήρωμα",
+"tr": "plērōma",
+"en": "[the] fulfillment",
+"s": "G4138",
+"m": "N-NSN",
+"lem": "πλήρωμα",
+"gl": "fulfillment"
+},
+{
+"t": "οὖν",
+"tr": "oun",
+"en": "therefore",
+"s": "G3767",
+"m": "CONJ",
+"lem": "οὖν",
+"gl": "therefore/then"
+},
+{
+"t": "νόμου",
+"tr": "nomou",
+"en": "of [the] law",
+"s": "G3551",
+"m": "N-GSM",
+"lem": "νόμος",
+"gl": "law"
+},
+{
+"t": "ἡ",
+"tr": "hē",
+"en": "<the>",
+"s": "G3588",
+"m": "T-NSF",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "ἀγάπη.¶",
+"tr": "agapē",
+"en": "love [is].",
+"s": "G0026",
+"m": "N-NSF",
+"lem": "ἀγάπη",
+"gl": "love"
+}
+],
+"2Co.4.4": [
+{
+"t": "ἐν",
+"tr": "en",
+"en": "in",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "οἷς",
+"tr": "hois",
+"en": "whom",
+"s": "G3739",
+"m": "R-DPM",
+"lem": "ὅς, ἥ",
+"gl": "which"
+},
+{
+"t": "ὁ",
+"tr": "ho",
+"en": "the",
+"s": "G3588",
+"m": "T-NSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "θεὸς",
+"tr": "theos",
+"en": "god",
+"s": "G2316",
+"m": "N-NSM",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "τοῦ",
+"tr": "tou",
+"en": "of the",
+"s": "G3588",
+"m": "T-GSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "αἰῶνος",
+"tr": "aiōnos",
+"en": "age",
+"s": "G0165G",
+"m": "N-GSM",
+"lem": "αἰών",
+"gl": "an age"
+},
+{
+"t": "τούτου",
+"tr": "toutou",
+"en": "this",
+"s": "G3778",
+"m": "D-GSM",
+"lem": "οὗτος",
+"gl": "this/he/she/it"
+},
+{
+"t": "ἐτύφλωσεν",
+"tr": "etuphlōsen",
+"en": "has blinded",
+"s": "G5186",
+"m": "V-AAI-3S",
+"lem": "τυφλόω",
+"gl": "to blind"
+},
+{
+"t": "τὰ",
+"tr": "ta",
+"en": "the",
+"s": "G3588",
+"m": "T-APN",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "νοήματα",
+"tr": "noēmata",
+"en": "minds",
+"s": "G3540",
+"m": "N-APN",
+"lem": "νόημα",
+"gl": "mind/thought"
+},
+{
+"t": "τῶν",
+"tr": "tōn",
+"en": "of the",
+"s": "G3588",
+"m": "T-GPM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "ἀπίστων",
+"tr": "apistōn",
+"en": "unbelieving",
+"s": "G0571",
+"m": "A-GPM",
+"lem": "ἄπιστος",
+"gl": "unbelieving"
+},
+{
+"t": "εἰς",
+"tr": "eis",
+"en": "so as for",
+"s": "G1519",
+"m": "PREP",
+"lem": "εἰς",
+"gl": "toward"
+},
+{
+"t": "τὸ",
+"tr": "to",
+"en": "<the>",
+"s": "G3588",
+"m": "T-ASN",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "μὴ",
+"tr": "mē",
+"en": "not",
+"s": "G3361",
+"m": "PRT-N",
+"lem": "μή",
+"gl": "not"
+},
+{
+"t": "αὐγάσαι",
+"tr": "augasai",
+"en": "to beam forth",
+"s": "G0826",
+"m": "V-AAN",
+"lem": "αὐγάζω",
+"gl": "to see"
+},
+{
+"t": "τὸν",
+"tr": "ton",
+"en": "the",
+"s": "G3588",
+"m": "T-ASM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "φωτισμὸν",
+"tr": "phōtismon",
+"en": "illumination",
+"s": "G5462",
+"m": "N-ASM",
+"lem": "φωτισμός",
+"gl": "light"
+},
+{
+"t": "τοῦ",
+"tr": "tou",
+"en": "of the",
+"s": "G3588",
+"m": "T-GSN",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "εὐαγγελίου",
+"tr": "euangeliou",
+"en": "gospel",
+"s": "G2098",
+"m": "N-GSN",
+"lem": "εὐαγγέλιον",
+"gl": "gospel"
+},
+{
+"t": "τῆς",
+"tr": "tēs",
+"en": "of the",
+"s": "G3588",
+"m": "T-GSF",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "δόξης",
+"tr": "doxēs",
+"en": "glory",
+"s": "G1391",
+"m": "N-GSF",
+"lem": "δόξα",
+"gl": "glory"
+},
+{
+"t": "τοῦ",
+"tr": "tou",
+"en": "<the>",
+"s": "G3588",
+"m": "T-GSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "Χριστοῦ,",
+"tr": "Christou",
+"en": "of Christ,",
+"s": "G5547",
+"m": "N-GSM-T",
+"lem": "Χριστός",
+"gl": "Christ"
+},
+{
+"t": "ὅς",
+"tr": "hos",
+"en": "who",
+"s": "G3739",
+"m": "R-NSM",
+"lem": "ὅς, ἥ",
+"gl": "which"
+},
+{
+"t": "ἐστιν",
+"tr": "estin",
+"en": "is",
+"s": "G1510",
+"m": "V-PAI-3S",
+"lem": "εἰμί",
+"gl": "to be"
+},
+{
+"t": "εἰκὼν",
+"tr": "eikōn",
+"en": "[the] image",
+"s": "G1504",
+"m": "N-NSF",
+"lem": "εἰκών",
+"gl": "image"
+},
+{
+"t": "τοῦ",
+"tr": "tou",
+"en": "<the>",
+"s": "G3588",
+"m": "T-GSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "θεοῦ.¶",
+"tr": "theou",
+"en": "of God.",
+"s": "G2316",
+"m": "N-GSM-T",
+"lem": "θεός",
+"gl": "God"
+}
+],
+"Gal.3.11": [
+{
+"t": "ὅτι",
+"tr": "hoti",
+"en": "for",
+"s": "G3754H",
+"m": "CONJ",
+"lem": "ὅτι",
+"gl": "that/since"
+},
+{
+"t": "δὲ",
+"tr": "de",
+"en": "now",
+"s": "G1161",
+"m": "CONJ",
+"lem": "δέ",
+"gl": "but/and"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "by",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "νόμῳ",
+"tr": "nomō",
+"en": "[the] law",
+"s": "G3551",
+"m": "N-DSM",
+"lem": "νόμος",
+"gl": "law"
+},
+{
+"t": "οὐδεὶς",
+"tr": "oudeis",
+"en": "no [one]",
+"s": "G3762",
+"m": "A-NSM",
+"lem": "οὐδείς",
+"gl": "none"
+},
+{
+"t": "δικαιοῦται",
+"tr": "dikaioutai",
+"en": "is justified",
+"s": "G1344",
+"m": "V-PPI-3S",
+"lem": "δικαιόω",
+"gl": "to justify"
+},
+{
+"t": "παρὰ",
+"tr": "para",
+"en": "before",
+"s": "G3844",
+"m": "PREP",
+"lem": "παρά",
+"gl": "from with"
+},
+{
+"t": "τῷ",
+"tr": "tō",
+"en": "<the>",
+"s": "G3588",
+"m": "T-DSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "θεῷ",
+"tr": "theō",
+"en": "God",
+"s": "G2316",
+"m": "N-DSM-T",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "δῆλον,",
+"tr": "dēlon",
+"en": "[is] evident,",
+"s": "G1212",
+"m": "A-NSN",
+"lem": "δῆλος",
+"gl": "clear"
+},
+{
+"t": "ὅτι",
+"tr": "hoti",
+"en": "because",
+"s": "G3754H",
+"m": "CONJ",
+"lem": "ὅτι",
+"gl": "that/since"
+},
+{
+"t": "ὁ",
+"tr": "ho",
+"en": "The",
+"s": "G3588",
+"m": "T-NSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "δίκαιος",
+"tr": "dikaios",
+"en": "righteous",
+"s": "G1342",
+"m": "A-NSM",
+"lem": "δίκαιος",
+"gl": "just"
+},
+{
+"t": "ἐκ",
+"tr": "ek",
+"en": "by",
+"s": "G1537",
+"m": "PREP",
+"lem": "ἐκ",
+"gl": "out from"
+},
+{
+"t": "πίστεως",
+"tr": "pisteōs",
+"en": "faith",
+"s": "G4102G",
+"m": "N-GSF",
+"lem": "πίστις",
+"gl": "faith"
+},
+{
+"t": "ζήσεται·",
+"tr": "zēsetai",
+"en": "will live;",
+"s": "G2198",
+"m": "V-FDI-3S",
+"lem": "ζάω",
+"gl": "to live"
+}
+],
+"Gal.5.6": [
+{
+"t": "ἐν",
+"tr": "en",
+"en": "In",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "γὰρ",
+"tr": "gar",
+"en": "for",
+"s": "G1063",
+"m": "CONJ",
+"lem": "γάρ",
+"gl": "for"
+},
+{
+"t": "Χριστῷ",
+"tr": "Christō",
+"en": "Christ",
+"s": "G5547",
+"m": "N-DSM-T",
+"lem": "Χριστός",
+"gl": "Christ"
+},
+{
+"t": "Ἰησοῦ",
+"tr": "Iēsou",
+"en": "Jesus",
+"s": "G2424G",
+"m": "N-DSM-P",
+"lem": "Ἰησοῦς",
+"gl": "Jesus/Joshua"
+},
+{
+"t": "οὔτε",
+"tr": "oute",
+"en": "neither",
+"s": "G3777",
+"m": "CONJ-N",
+"lem": "οὔτε",
+"gl": "neither"
+},
+{
+"t": "περιτομή",
+"tr": "peritomē",
+"en": "circumcision",
+"s": "G4061",
+"m": "N-NSF",
+"lem": "περιτομή",
+"gl": "circumcision"
+},
+{
+"t": "τι",
+"tr": "ti",
+"en": "any",
+"s": "G5100",
+"m": "X-ASN",
+"lem": "τις",
+"gl": "one"
+},
+{
+"t": "ἰσχύει",
+"tr": "ischuei",
+"en": "has power",
+"s": "G2480",
+"m": "V-PAI-3S",
+"lem": "ἰσχύω",
+"gl": "be strong"
+},
+{
+"t": "οὔτε",
+"tr": "oute",
+"en": "nor",
+"s": "G3777",
+"m": "CONJ-N",
+"lem": "οὔτε",
+"gl": "neither"
+},
+{
+"t": "ἀκροβυστία",
+"tr": "akrobustia",
+"en": "uncircumcision",
+"s": "G0203",
+"m": "N-NSF",
+"lem": "ἀκροβυστία",
+"gl": "uncircumcision "
+},
+{
+"t": "ἀλλὰ",
+"tr": "alla",
+"en": "but only",
+"s": "G0235",
+"m": "CONJ",
+"lem": "ἀλλά",
+"gl": "but"
+},
+{
+"t": "πίστις",
+"tr": "pistis",
+"en": "faith",
+"s": "G4102G",
+"m": "N-NSF",
+"lem": "πίστις",
+"gl": "faith"
+},
+{
+"t": "δι᾽",
+"tr": "di᾽",
+"en": "through",
+"s": "G1223",
+"m": "PREP",
+"lem": "διά",
+"gl": "through/because of"
+},
+{
+"t": "ἀγάπης",
+"tr": "agapēs",
+"en": "love",
+"s": "G0026",
+"m": "N-GSF",
+"lem": "ἀγάπη",
+"gl": "love"
+},
+{
+"t": "ἐνεργουμένη.",
+"tr": "energoumenē",
+"en": "working.",
+"s": "G1754",
+"m": "V-PMP-NSF",
+"lem": "ἐνεργέω",
+"gl": "be active"
+}
+],
+"Gal.5.14": [
+{
+"t": "ὁ",
+"tr": "ho",
+"en": "<the>",
+"s": "G3588",
+"m": "T-NSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "γὰρ",
+"tr": "gar",
+"en": "For",
+"s": "G1063",
+"m": "CONJ",
+"lem": "γάρ",
+"gl": "for"
+},
+{
+"t": "πᾶς",
+"tr": "pas",
+"en": "the entire",
+"s": "G3956",
+"m": "A-NSM",
+"lem": "πᾶς",
+"gl": "all"
+},
+{
+"t": "νόμος",
+"tr": "nomos",
+"en": "Law",
+"s": "G3551",
+"m": "N-NSM",
+"lem": "νόμος",
+"gl": "law"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "in",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "ἑνὶ",
+"tr": "heni",
+"en": "one",
+"s": "G1520",
+"m": "A-DSM",
+"lem": "εἷς",
+"gl": "one"
+},
+{
+"t": "λόγῳ",
+"tr": "logō",
+"en": "word",
+"s": "G3056",
+"m": "N-DSM",
+"lem": "λόγος",
+"gl": "word"
+},
+{
+"t": "πεπλήρωται,",
+"tr": "peplērōtai",
+"en": "has been fulfilled",
+"s": "G4137",
+"m": "V-RPI-3S",
+"lem": "πληρόω",
+"gl": "to fulfill"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "in",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "τῷ",
+"tr": "tō",
+"en": "this",
+"s": "G3588",
+"m": "T-DSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "ἀγαπήσεις",
+"tr": "agapēseis",
+"en": "You will love",
+"s": "G0025",
+"m": "V-FAI-2S",
+"lem": "ἀγαπάω",
+"gl": "to love"
+},
+{
+"t": "τὸν",
+"tr": "ton",
+"en": "the",
+"s": "G3588",
+"m": "T-ASM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "πλησίον",
+"tr": "plēsion",
+"en": "neighbour",
+"s": "G4139",
+"m": "ADV",
+"lem": "πλησίον",
+"gl": "near/neighbour"
+},
+{
+"t": "σου",
+"tr": "sou",
+"en": "of you",
+"s": "G4771",
+"m": "P-2GS",
+"lem": "σύ",
+"gl": "you"
+},
+{
+"t": "ὡς",
+"tr": "hōs",
+"en": "as",
+"s": "G5613",
+"m": "PRT",
+"lem": "ὡς",
+"gl": "which/how"
+},
+{
+"t": "σεαυτόν.",
+"tr": "seauton",
+"en": "yourself.",
+"s": "G4771",
+"m": "F-2ASM",
+"lem": "σεαυτοῦ",
+"gl": "yourself"
+}
+],
+"Eph.2.8": [
+{
+"t": "Τῇ",
+"tr": "Tē",
+"en": "<the>",
+"s": "G3588",
+"m": "T-DSF",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "γὰρ",
+"tr": "gar",
+"en": "For",
+"s": "G1063",
+"m": "CONJ",
+"lem": "γάρ",
+"gl": "for"
+},
+{
+"t": "χάριτί",
+"tr": "chariti",
+"en": "by grace",
+"s": "G5485",
+"m": "N-DSF",
+"lem": "χάρις",
+"gl": "grace"
+},
+{
+"t": "ἐστε",
+"tr": "este",
+"en": "you are",
+"s": "G1510",
+"m": "V-PAI-2P",
+"lem": "εἰμί",
+"gl": "to be"
+},
+{
+"t": "σεσῳσμένοι",
+"tr": "sesōsmenoi",
+"en": "saved",
+"s": "G4982",
+"m": "V-RPP-NPM",
+"lem": "σῴζω",
+"gl": "to save"
+},
+{
+"t": "διὰ",
+"tr": "dia",
+"en": "through",
+"s": "G1223",
+"m": "PREP",
+"lem": "διά",
+"gl": "through/because of"
+},
+{
+"t": "πίστεως,",
+"tr": "pisteōs",
+"en": "faith,",
+"s": "G4102G",
+"m": "N-GSF",
+"lem": "πίστις",
+"gl": "faith"
+},
+{
+"t": "καὶ",
+"tr": "kai",
+"en": "and",
+"s": "G2532",
+"m": "CONJ",
+"lem": "καί",
+"gl": "and"
+},
+{
+"t": "τοῦτο",
+"tr": "touto",
+"en": "this",
+"s": "G3778",
+"m": "D-NSN",
+"lem": "οὗτος",
+"gl": "this/he/she/it"
+},
+{
+"t": "οὐκ",
+"tr": "ouk",
+"en": "not",
+"s": "G3756",
+"m": "PRT-N",
+"lem": "οὐ",
+"gl": "no"
+},
+{
+"t": "ἐξ",
+"tr": "ex",
+"en": "of",
+"s": "G1537",
+"m": "PREP",
+"lem": "ἐκ",
+"gl": "out from"
+},
+{
+"t": "ὑμῶν,",
+"tr": "humōn",
+"en": "yourselves,",
+"s": "G4771",
+"m": "P-2GP",
+"lem": "σύ",
+"gl": "you"
+},
+{
+"t": "θεοῦ",
+"tr": "theou",
+"en": "[it is] of God",
+"s": "G2316",
+"m": "N-GSM-T",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "τὸ",
+"tr": "to",
+"en": "the",
+"s": "G3588",
+"m": "T-NSN",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "δῶρον,",
+"tr": "dōron",
+"en": "gift,",
+"s": "G1435",
+"m": "N-NSN",
+"lem": "δῶρον",
+"gl": "gift"
+}
+],
+"Eph.2.9": [
+{
+"t": "οὐκ",
+"tr": "ouk",
+"en": "not",
+"s": "G3756",
+"m": "PRT-N",
+"lem": "οὐ",
+"gl": "no"
+},
+{
+"t": "ἐξ",
+"tr": "ex",
+"en": "as a result of",
+"s": "G1537",
+"m": "PREP",
+"lem": "ἐκ",
+"gl": "out from"
+},
+{
+"t": "ἔργων,",
+"tr": "ergōn",
+"en": "works,",
+"s": "G2041",
+"m": "N-GPN",
+"lem": "ἔργον",
+"gl": "work"
+},
+{
+"t": "ἵνα",
+"tr": "ina",
+"en": "so that",
+"s": "G2443",
+"m": "CONJ",
+"lem": "ἵνα",
+"gl": "in order that/to"
+},
+{
+"t": "μή",
+"tr": "mē",
+"en": "not",
+"s": "G3361",
+"m": "PRT-N",
+"lem": "μή",
+"gl": "not"
+},
+{
+"t": "τις",
+"tr": "tis",
+"en": "anyone",
+"s": "G5100",
+"m": "X-NSM",
+"lem": "τις",
+"gl": "one"
+},
+{
+"t": "καυχήσηται.",
+"tr": "kauchēsētai",
+"en": "may boast.",
+"s": "G2744",
+"m": "V-ADS-3S",
+"lem": "καυχάομαι",
+"gl": "to boast"
+}
+],
+"Eph.2.10": [
+{
+"t": "αὐτοῦ",
+"tr": "autou",
+"en": "Of Him",
+"s": "G0846",
+"m": "P-GSM",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "γάρ",
+"tr": "gar",
+"en": "for",
+"s": "G1063",
+"m": "CONJ",
+"lem": "γάρ",
+"gl": "for"
+},
+{
+"t": "ἐσμεν",
+"tr": "esmen",
+"en": "we are",
+"s": "G1510",
+"m": "V-PAI-1P",
+"lem": "εἰμί",
+"gl": "to be"
+},
+{
+"t": "ποίημα",
+"tr": "poiēma",
+"en": "workmanship",
+"s": "G4161",
+"m": "N-NSN",
+"lem": "ποίημα",
+"gl": "workmanship"
+},
+{
+"t": "κτισθέντες",
+"tr": "ktisthentes",
+"en": "having been created",
+"s": "G2936",
+"m": "V-APP-NPM",
+"lem": "κτίζω",
+"gl": "to create"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "in",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "Χριστῷ",
+"tr": "Christō",
+"en": "Christ",
+"s": "G5547",
+"m": "N-DSM-T",
+"lem": "Χριστός",
+"gl": "Christ"
+},
+{
+"t": "Ἰησοῦ",
+"tr": "Iēsou",
+"en": "Jesus",
+"s": "G2424G",
+"m": "N-DSM-P",
+"lem": "Ἰησοῦς",
+"gl": "Jesus/Joshua"
+},
+{
+"t": "ἐπὶ",
+"tr": "epi",
+"en": "for",
+"s": "G1909",
+"m": "PREP",
+"lem": "ἐπί",
+"gl": "upon/to/against"
+},
+{
+"t": "ἔργοις",
+"tr": "ergois",
+"en": "works",
+"s": "G2041",
+"m": "N-DPN",
+"lem": "ἔργον",
+"gl": "work"
+},
+{
+"t": "ἀγαθοῖς",
+"tr": "agathois",
+"en": "good",
+"s": "G0018",
+"m": "A-DPN",
+"lem": "ἀγαθός",
+"gl": "good-doer"
+},
+{
+"t": "οἷς",
+"tr": "hois",
+"en": "which",
+"s": "G3739",
+"m": "R-DPN",
+"lem": "ὅς, ἥ",
+"gl": "which"
+},
+{
+"t": "προητοίμασεν",
+"tr": "proētoimasen",
+"en": "prepared beforehand",
+"s": "G4282",
+"m": "V-AAI-3S",
+"lem": "προετοιμάζω",
+"gl": "to prepare"
+},
+{
+"t": "ὁ",
+"tr": "ho",
+"en": "<the>",
+"s": "G3588",
+"m": "T-NSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "θεός,",
+"tr": "theos",
+"en": "God,",
+"s": "G2316",
+"m": "N-NSM-T",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "ἵνα",
+"tr": "ina",
+"en": "that",
+"s": "G2443",
+"m": "CONJ",
+"lem": "ἵνα",
+"gl": "in order that/to"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "in",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "αὐτοῖς",
+"tr": "autois",
+"en": "them",
+"s": "G0846",
+"m": "P-DPN",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "περιπατήσωμεν.¶",
+"tr": "peripatēsōmen",
+"en": "we may walk.",
+"s": "G4043",
+"m": "V-AAS-1P",
+"lem": "περιπατέω",
+"gl": "to walk"
+}
+],
+"Col.1.15": [
+{
+"t": "ὅς",
+"tr": "hos",
+"en": "[He]",
+"s": "G3739",
+"m": "R-NSM",
+"lem": "ὅς, ἥ",
+"gl": "which"
+},
+{
+"t": "ἐστιν",
+"tr": "estin",
+"en": "is",
+"s": "G1510",
+"m": "V-PAI-3S",
+"lem": "εἰμί",
+"gl": "to be"
+},
+{
+"t": "εἰκὼν",
+"tr": "eikōn",
+"en": "[the] image",
+"s": "G1504",
+"m": "N-NSF",
+"lem": "εἰκών",
+"gl": "image"
+},
+{
+"t": "τοῦ",
+"tr": "tou",
+"en": "of the",
+"s": "G3588",
+"m": "T-GSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "θεοῦ",
+"tr": "theou",
+"en": "God",
+"s": "G2316",
+"m": "N-GSM-T",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "τοῦ",
+"tr": "tou",
+"en": "<the>",
+"s": "G3588",
+"m": "T-GSM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "ἀοράτου,",
+"tr": "aoratou",
+"en": "invisible,",
+"s": "G0517",
+"m": "A-GSM",
+"lem": "ἀόρατος",
+"gl": "invisible"
+},
+{
+"t": "πρωτότοκος",
+"tr": "prōtotokos",
+"en": "[the] firstborn",
+"s": "G4416",
+"m": "A-NSM",
+"lem": "πρωτότοκος",
+"gl": "firstborn"
+},
+{
+"t": "πάσης",
+"tr": "pasēs",
+"en": "over all",
+"s": "G3956",
+"m": "A-GSF",
+"lem": "πᾶς",
+"gl": "all"
+},
+{
+"t": "κτίσεως·",
+"tr": "ktiseōs",
+"en": "creation;",
+"s": "G2937",
+"m": "N-GSF",
+"lem": "κτίσις",
+"gl": "creation"
+}
+],
+"Jas.2.8": [
+{
+"t": "εἰ",
+"tr": "ei",
+"en": "If",
+"s": "G1487G",
+"m": "COND",
+"lem": "εἰ",
+"gl": "if"
+},
+{
+"t": "μέντοι",
+"tr": "mentoi",
+"en": "indeed",
+"s": "G3305",
+"m": "CONJ",
+"lem": "μέντοι",
+"gl": "yet"
+},
+{
+"t": "νόμον",
+"tr": "nomon",
+"en": "[the] law",
+"s": "G3551",
+"m": "N-ASM",
+"lem": "νόμος",
+"gl": "law"
+},
+{
+"t": "τελεῖτε",
+"tr": "teleite",
+"en": "you keep",
+"s": "G5055",
+"m": "V-PAI-2P",
+"lem": "τελέω",
+"gl": "to finish"
+},
+{
+"t": "βασιλικὸν",
+"tr": "basilikon",
+"en": "royal",
+"s": "G0937",
+"m": "A-ASM",
+"lem": "βασιλικός",
+"gl": "royal"
+},
+{
+"t": "κατὰ",
+"tr": "kata",
+"en": "according to",
+"s": "G2596",
+"m": "PREP",
+"lem": "κατά",
+"gl": "according to"
+},
+{
+"t": "τὴν",
+"tr": "tēn",
+"en": "the",
+"s": "G3588",
+"m": "T-ASF",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "γραφήν·",
+"tr": "graphēn",
+"en": "Scripture;",
+"s": "G1124",
+"m": "N-ASF",
+"lem": "γραφή",
+"gl": "a writing"
+},
+{
+"t": "ἀγαπήσεις",
+"tr": "agapēseis",
+"en": "You will love",
+"s": "G0025",
+"m": "V-FAI-2S",
+"lem": "ἀγαπάω",
+"gl": "to love"
+},
+{
+"t": "τὸν",
+"tr": "ton",
+"en": "the",
+"s": "G3588",
+"m": "T-ASM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "πλησίον",
+"tr": "plēsion",
+"en": "neighbour",
+"s": "G4139",
+"m": "ADV",
+"lem": "πλησίον",
+"gl": "near/neighbour"
+},
+{
+"t": "σου",
+"tr": "sou",
+"en": "of you",
+"s": "G4771",
+"m": "P-2GS",
+"lem": "σύ",
+"gl": "you"
+},
+{
+"t": "ὡς",
+"tr": "hōs",
+"en": "as",
+"s": "G5613",
+"m": "PRT",
+"lem": "ὡς",
+"gl": "which/how"
+},
+{
+"t": "σεαυτόν,",
+"tr": "seauton",
+"en": "yourself,",
+"s": "G4771",
+"m": "F-2ASM",
+"lem": "σεαυτοῦ",
+"gl": "yourself"
+},
+{
+"t": "καλῶς",
+"tr": "kalōs",
+"en": "well",
+"s": "G2573",
+"m": "ADV",
+"lem": "καλῶς",
+"gl": "well"
+},
+{
+"t": "ποιεῖτε·",
+"tr": "poieite",
+"en": "you are doing;",
+"s": "G4160G",
+"m": "V-PAI-2P",
+"lem": "ποιέω",
+"gl": "to do/make"
+}
+],
+"Jas.2.24": [
+{
+"t": "ὁρᾶτε",
+"tr": "horate",
+"en": "You see",
+"s": "G3708",
+"m": "V-PAI-2P",
+"lem": "ὁράω",
+"gl": "to see"
+},
+{
+"t": "ὅτι",
+"tr": "hoti",
+"en": "that",
+"s": "G3754G",
+"m": "CONJ",
+"lem": "ὅτι",
+"gl": "that/since"
+},
+{
+"t": "ἐξ",
+"tr": "ex",
+"en": "by",
+"s": "G1537",
+"m": "PREP",
+"lem": "ἐκ",
+"gl": "out from"
+},
+{
+"t": "ἔργων",
+"tr": "ergōn",
+"en": "works",
+"s": "G2041",
+"m": "N-GPN",
+"lem": "ἔργον",
+"gl": "work"
+},
+{
+"t": "δικαιοῦται",
+"tr": "dikaioutai",
+"en": "is justified",
+"s": "G1344",
+"m": "V-PPI-3S",
+"lem": "δικαιόω",
+"gl": "to justify"
+},
+{
+"t": "ἄνθρωπος",
+"tr": "anthrōpos",
+"en": "a man",
+"s": "G0444",
+"m": "N-NSM",
+"lem": "ἄνθρωπος",
+"gl": "a human"
+},
+{
+"t": "καὶ",
+"tr": "kai",
+"en": "and",
+"s": "G2532",
+"m": "CONJ",
+"lem": "καί",
+"gl": "and"
+},
+{
+"t": "οὐκ",
+"tr": "ouk",
+"en": "not",
+"s": "G3756",
+"m": "PRT-N",
+"lem": "οὐ",
+"gl": "no"
+},
+{
+"t": "ἐκ",
+"tr": "ek",
+"en": "by",
+"s": "G1537",
+"m": "PREP",
+"lem": "ἐκ",
+"gl": "out from"
+},
+{
+"t": "πίστεως",
+"tr": "pisteōs",
+"en": "faith",
+"s": "G4102G",
+"m": "N-GSF",
+"lem": "πίστις",
+"gl": "faith"
+},
+{
+"t": "μόνον.¶",
+"tr": "monon",
+"en": "alone.",
+"s": "G3441",
+"m": "A-ASN",
+"lem": "μόνος",
+"gl": "alone"
+}
+],
+"Jas.3.9": [
+{
+"t": "ἐν",
+"tr": "en",
+"en": "With",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "αὐτῇ",
+"tr": "autē",
+"en": "it",
+"s": "G0846",
+"m": "P-DSF",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "εὐλογοῦμεν",
+"tr": "eulogoumen",
+"en": "we bless",
+"s": "G2127",
+"m": "V-PAI-1P",
+"lem": "εὐλογέω",
+"gl": "to praise/bless"
+},
+{
+"t": "τὸν",
+"tr": "ton",
+"en": "the",
+"s": "G3588",
+"m": "T-ASM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "κύριον",
+"tr": "kurion",
+"en": "Lord",
+"s": "G2962G",
+"m": "N-ASM-T",
+"lem": "κύριος",
+"gl": "lord"
+},
+{
+"t": "καὶ",
+"tr": "kai",
+"en": "and",
+"s": "G2532",
+"m": "CONJ",
+"lem": "καί",
+"gl": "and"
+},
+{
+"t": "πατέρα",
+"tr": "patera",
+"en": "Father",
+"s": "G3962",
+"m": "N-ASM-T",
+"lem": "πατήρ",
+"gl": "father"
+},
+{
+"t": "καὶ",
+"tr": "kai",
+"en": "and",
+"s": "G2532",
+"m": "CONJ",
+"lem": "καί",
+"gl": "and"
+},
+{
+"t": "ἐν",
+"tr": "en",
+"en": "with",
+"s": "G1722",
+"m": "PREP",
+"lem": "ἐν",
+"gl": "in/on/among"
+},
+{
+"t": "αὐτῇ",
+"tr": "autē",
+"en": "it",
+"s": "G0846",
+"m": "P-DSF",
+"lem": "αὐτός",
+"gl": "he/she/it/self"
+},
+{
+"t": "καταρώμεθα",
+"tr": "katarōmetha",
+"en": "we curse",
+"s": "G2672",
+"m": "V-PNI-1P",
+"lem": "καταράομαι",
+"gl": "to curse"
+},
+{
+"t": "τοὺς",
+"tr": "tous",
+"en": "<the>",
+"s": "G3588",
+"m": "T-APM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "ἀνθρώπους",
+"tr": "anthrōpous",
+"en": "men",
+"s": "G0444",
+"m": "N-APM",
+"lem": "ἄνθρωπος",
+"gl": "a human"
+},
+{
+"t": "τοὺς",
+"tr": "tous",
+"en": "those",
+"s": "G3588",
+"m": "T-APM",
+"lem": "ὁ",
+"gl": "the/this/who"
+},
+{
+"t": "καθ᾽",
+"tr": "kath᾽",
+"en": "according to",
+"s": "G2596",
+"m": "PREP",
+"lem": "κατά",
+"gl": "according to"
+},
+{
+"t": "ὁμοίωσιν",
+"tr": "homoiōsin",
+"en": "[the] likeness",
+"s": "G3669",
+"m": "N-ASF",
+"lem": "ὁμοίωσις",
+"gl": "likeness"
+},
+{
+"t": "θεοῦ",
+"tr": "theou",
+"en": "of God",
+"s": "G2316",
+"m": "N-GSM-T",
+"lem": "θεός",
+"gl": "God"
+},
+{
+"t": "γεγονότας·",
+"tr": "gegonotas",
+"en": "having been made;",
+"s": "G1096",
+"m": "V-2RAP-APM",
+"lem": "γίνομαι",
+"gl": "to be"
+}
+]
+}
